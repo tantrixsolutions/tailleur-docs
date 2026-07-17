@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sartoria Theme — Documentation</title>
+<style>
+  :root{--ink:#1a1a1a;--soft:#555;--line:#e7e3dc;--bg:#faf8f4;--accent:#7a1f2b;--surface:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  header{background:var(--surface);border-bottom:1px solid var(--line);padding:40px 24px;text-align:center}
+  header h1{margin:0;font-size:34px;letter-spacing:.28em;font-weight:600}
+  header p{margin:8px 0 0;color:var(--soft)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  nav.toc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin:32px auto}
+  nav.toc h2{margin:0 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+  nav.toc a{display:inline-block;margin:4px 14px 4px 0;color:var(--accent);text-decoration:none}
+  nav.toc a:hover{text-decoration:underline}
+  section{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:28px 32px;margin:22px auto}
+  h2{font-size:22px;margin:0 0 14px;border-bottom:1px solid var(--line);padding-bottom:10px}
+  h3{font-size:16px;margin:22px 0 6px}
+  ol,ul{padding-left:22px}
+  li{margin:6px 0}
+  code{background:#f1ede6;border-radius:4px;padding:1px 6px;font-size:.9em}
+  .note{background:#f6f1ea;border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 6px 6px 0;margin:14px 0}
+  footer{text-align:center;color:var(--soft);padding:40px 24px;font-size:14px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <h1>S A R T O R I A</h1>
+  <p>Theme documentation &amp; setup guide</p>
+</header>
+
+<div class="wrap">
+<nav class="toc">
+  <h2>Contents</h2>
+  <a href="#start">Getting started</a>
+  <a href="#presets">Choosing a preset</a>
+  <a href="#brand">Logo, colours &amp; fonts</a>
+  <a href="#header">Header &amp; menus</a>
+  <a href="#sections">Building pages with sections</a>
+  <a href="#flex">Flexibility &amp; design controls</a>
+  <a href="#footer">Footer</a>
+  <a href="#features">Setting up key features</a>
+  <a href="#aplus">A+ Content</a>
+  <a href="#metafields">Metafields &amp; store-side setup</a>
+  <a href="#filters">Collection pages &amp; filters</a>
+  <a href="#blog">Blog / Journal</a>
+  <a href="#i18n">Languages &amp; currency</a>
+  <a href="#apps">Using apps</a>
+  <a href="#faq">FAQ</a>
+  <a href="#support">Support</a>
+</nav>
+
+<section id="start">
+  <h2>Getting started</h2>
+  <ol>
+    <li>From your Shopify admin, go to <strong>Online Store → Themes</strong> and add the Sartoria theme.</li>
+    <li>Click <strong>Customize</strong> to open the theme editor.</li>
+    <li>Pick a preset that matches your brand (see below), then replace the demo content with your own products, images, menus and copy.</li>
+    <li>When you're happy, click <strong>Publish</strong>.</li>
+  </ol>
+  <div class="note">Sartoria is an <strong>Online Store 2.0</strong> theme — every page is built from sections you can add, remove, reorder and configure by drag-and-drop. No code required.</div>
+</section>
+
+<section id="presets">
+  <h2>Choosing a preset</h2>
+  <p>Sartoria ships with <strong>5 art-directed presets</strong>. Each sets a complete look — colours, fonts, homepage composition and styling. Switch in <strong>Theme settings → Theme styles</strong> (the preset picker at the top of theme settings).</p>
+  <ul>
+    <li><strong>Sartoria</strong> — Luxury heritage (flagship): warm ivory, oxblood accent, serif display.</li>
+    <li><strong>Noir</strong> — Minimalist editorial: high-contrast, restrained type, gallery-led.</li>
+    <li><strong>Capsule</strong> — Sustainable minimalism: clean white, taupe accent, quiet grid.</li>
+    <li><strong>Marigold</strong> — Ethnic / occasion: warm cream, amber/marigold accent, ornate serif.</li>
+    <li><strong>Motion</strong> — Activewear: cool light grey, olive accent, modern sans.</li>
+  </ul>
+  <div class="note">Switching a preset changes styling and the demo homepage. <strong>Your products, collections and menus are not affected.</strong> To apply a preset, select it in the preset picker, then click <strong>Save</strong>.</div>
+</section>
+
+<section id="brand">
+  <h2>Logo, colours &amp; fonts</h2>
+  <p>In <strong>Theme settings</strong>:</p>
+  <ul>
+    <li><strong>Brand assets</strong> — upload a logo image, or set a text brand name; also favicon and social-share image.</li>
+    <li><strong>Colours — Light / Dark</strong> — full palettes for both light and dark mode (background, text, accent, borders).</li>
+    <li><strong>Typography</strong> — choose heading and body fonts.</li>
+    <li><strong>Layout</strong> — page width and corner radius.</li>
+  </ul>
+</section>
+
+<section id="header">
+  <h2>Header &amp; menus</h2>
+  <p>Open the <strong>Header</strong> section in the editor:</p>
+  <ul>
+    <li><strong>Header layout preset</strong> — pick a ready-made composition: <em>Classic</em>, <em>Centered</em>, <em>Split</em> (nav flanking a centred logo), <em>Minimal</em>, <em>Transparent</em> (transparent over the hero, solid elsewhere), <em>Sticky</em> (stays on scroll) or <em>Mega</em> (full-width dropdowns). The default keeps your current settings.</li>
+    <li><strong>Transparency &amp; scroll</strong> — make the header transparent over the hero and/or sticky on scroll; set the background and menu opacity.</li>
+    <li><strong>Logo position</strong> — left, centre or right; separate logo width for desktop and mobile; option to centre the logo on mobile.</li>
+    <li><strong>Navigation placement</strong> — inline with the logo or on a second row.</li>
+    <li><strong>Second menu row</strong> — turn on and assign a second menu for large catalogs.</li>
+    <li><strong>Search style</strong> — icon (opens overlay) or an inline search bar.</li>
+    <li><strong>Icons</strong> — show/hide search, account, wishlist, dark-mode toggle, cart count.</li>
+    <li><strong>Mega menu</strong> — add a “Mega menu” block to a menu item; each can have up to 3 link columns plus an optional image, caption and link.</li>
+  </ul>
+  <p>Menus themselves are managed in <strong>Online Store → Navigation</strong>.</p>
+</section>
+
+<section id="sections">
+  <h2>Building pages with sections</h2>
+  <p>On any page, click <strong>Add section</strong> and choose from 60+ sections — heroes, featured products, lookbooks, editorial blocks, brand-story and provenance, social proof, and more. Drag to reorder; click any section to edit its settings and blocks.</p>
+</section>
+
+<section id="flex">
+  <h2>Flexibility &amp; design controls (every content section)</h2>
+  <p>Content sections share one control system, so you can restyle any of them without code. Every setting <strong>defaults to the built-in look</strong> — nothing changes until you opt in. Open a section and look for these groups:</p>
+  <h3>Background</h3>
+  <ul>
+    <li><strong>Background colour</strong>, and an optional <strong>background image</strong> with <strong>overlay colour + opacity</strong>.</li>
+    <li>Separate <strong>desktop and mobile focal point</strong> so the important part of the image stays in frame on each device.</li>
+  </ul>
+  <h3>Images (per device)</h3>
+  <ul>
+    <li><strong>Aspect ratio</strong> (e.g. portrait / square / landscape) and <strong>object-fit</strong> (cover or contain) set separately for desktop and mobile.</li>
+    <li>Optional <strong>separate mobile image</strong> for art-directed crops.</li>
+  </ul>
+  <h3>Layout &amp; cards</h3>
+  <ul>
+    <li><strong>Width</strong> (standard / wide / full-bleed), <strong>content alignment</strong>, and <strong>per-device padding</strong> (top/bottom, desktop and mobile).</li>
+    <li><strong>Card style</strong> variants (Classic, Minimal, Modern, Overlay, Bordered, Shadow, Image-only) with <strong>corner radius</strong> and <strong>hover effect</strong> (zoom / secondary image / fade / lift / overlay) — including hover speed, easing and overlay colour/opacity.</li>
+    <li><strong>Show/hide per device</strong>, an <strong>anchor ID</strong> (for in-page links) and a <strong>custom CSS class</strong>.</li>
+  </ul>
+  <h3>Headings &amp; motion</h3>
+  <ul>
+    <li><strong>Heading level (H2/H3/H4) and size</strong> on each section, for correct document outline and visual scale.</li>
+    <li><strong>Animation / reveal</strong> per section, plus a global <strong>Animation intensity</strong> preset in Theme settings — <em>Subtle</em>, <em>Standard</em> or <em>Expressive</em>. All motion respects <em>reduced-motion</em> and never blocks content.</li>
+    <li><strong>2026 accents</strong> (glassmorphism / aurora / bento) available as per-section overrides, off by default.</li>
+  </ul>
+  <div class="note">Buttons are themed globally in <strong>Theme settings → Buttons</strong> (fill/outline/soft styles + hover animation), and apply everywhere automatically.</div>
+</section>
+
+<section id="footer">
+  <h2>Footer</h2>
+  <p>Open the <strong>Footer</strong> section group:</p>
+  <ul>
+    <li><strong>Footer layout preset</strong> — <em>Classic</em> (multi-column), <em>Centered-minimal</em>, <em>Newsletter-first</em>, <em>Mega</em>, <em>Modern-split</em> or <em>Compact</em>.</li>
+    <li><strong>Columns</strong> — add link columns, a text column, a newsletter block, social icons, a stores block or an app block; drag to reorder.</li>
+    <li><strong>Background</strong> (colour/image/overlay), content width, per-device padding, link-hover style, heading &amp; link sizes.</li>
+    <li><strong>Social icon style</strong> (filled / outline / mono) and <strong>payment icon style</strong> (colour / mono); optional <strong>back-to-top</strong> button.</li>
+    <li><strong>Country/region &amp; language selectors</strong> appear automatically when you set up Markets / publish languages.</li>
+  </ul>
+  <p>Footer <strong>menus</strong> (shop, care, house, policies, etc.) are managed in <strong>Online Store → Navigation</strong> and assigned to each footer column.</p>
+</section>
+
+<section id="features">
+  <h2>Setting up key features</h2>
+  <h3>Wishlist</h3>
+  <p>On by default — the header heart and product-card hearts work out of the box (saved on the shopper's device). The Wishlist page lives at <code>/pages/wishlist</code>.</p>
+  <h3>Size guide</h3>
+  <p>Shown on product pages. Edit the size tables in the size-guide settings; per-product overrides use a product metafield.</p>
+  <h3>Back-in-stock</h3>
+  <p>Automatically appears on sold-out variants — shoppers enter their email to be notified.</p>
+  <h3>Subscriptions, pre-order, gift wrap, bundles</h3>
+  <p>Subscriptions use Shopify's native selling plans (set them on the product). Pre-order, gift wrap and bundle builder are configured via their product settings / sections.</p>
+  <h3>Newsletter pop-up</h3>
+  <p>Add the <strong>Newsletter popup</strong> section. Set the trigger (after seconds / on scroll / exit-intent) and the frequency cap. Off by default.</p>
+</section>
+
+<section id="aplus">
+  <h2>A+ Content (enhanced product storytelling)</h2>
+  <p>Add rich image-and-text blocks to the products you choose — no app needed.</p>
+  <ol>
+    <li>Go to <strong>Settings → Custom data → Metaobjects</strong> and create <strong>A+ block</strong> entries (choose a layout: image-left, image-right, full-width banner, two-image, text, spec table, or video; add your heading, text and images).</li>
+    <li>On a product, open the <strong>A+ blocks</strong> field and add the blocks you want.</li>
+    <li>The product page shows them automatically. Products with no A+ blocks simply don't show the section.</li>
+  </ol>
+</section>
+
+<section id="metafields">
+  <h2>Metafields &amp; store-side setup</h2>
+  <p>Two display features are built into the theme but show real data only once you add the matching <strong>product metafields</strong> in your store. The theme renders nothing (no empty boxes) until the data exists, so they are safe to leave unset.</p>
+
+  <h3>Model stats pill (&ldquo;Model is 6&prime;1&Prime;, wears M&rdquo;)</h3>
+  <ol>
+    <li>Go to <strong>Settings → Custom data → Products → Add definition</strong>.</li>
+    <li>Create a metafield with namespace &amp; key <code>custom.model_pill</code>, type <strong>JSON</strong> (or single-line text). Example value: <code>{"height":"6&prime;1&Prime; / 185cm","size":"Wears size M"}</code>.</li>
+    <li>On each product, fill in the <code>custom.model_pill</code> field. The pill then overlays the product gallery. (You can also type the height/size directly into the PDP <em>Model stats</em> block; the metafield is the per-product fallback.)</li>
+  </ol>
+
+  <h3>Reviews &amp; star ratings</h3>
+  <p>The review <em>display</em> (star summary + customer review cards) is built in — no reviews app needed — but it reads review data from product metafields:</p>
+  <ul>
+    <li><code>reviews.rating</code> — type <strong>Rating</strong> — the average score (drives the star summary).</li>
+    <li><code>reviews.rating_count</code> — type <strong>Integer</strong> — number of reviews.</li>
+    <li><code>reviews.items</code> — type <strong>JSON</strong> — the array of individual reviews (author, rating, body, date) shown in the &ldquo;How it actually wears&rdquo; section.</li>
+  </ul>
+  <p>Create these three under <strong>Settings → Custom data → Products</strong>, then populate them per product (manually, by import, or by syncing from a reviews app that writes to these metafields). Products with no review metafields simply hide the rating and review section.</p>
+</section>
+
+<section id="filters">
+  <h2>Collection pages &amp; filters</h2>
+  <p>Availability and price filters work out of the box. To add <strong>Size</strong> and <strong>Colour</strong> filters, install Shopify's free <strong>Search &amp; Discovery</strong> app, then go to <strong>Search &amp; Discovery → Filters → Add filter</strong> and add Size (and Color). They appear on all collection pages automatically.</p>
+  <h3>Filtering &amp; sorting behaviour</h3>
+  <ul>
+    <li><strong>AJAX filtering</strong> — filters and sorting update the grid <strong>without a page reload</strong>, keep the URL in sync (shareable/bookmarkable), and announce the new result count to screen readers.</li>
+    <li><strong>Filter style</strong> — sidebar, horizontal bar, slide-in drawer, sticky sidebar or popup; colour/size swatches, result counts, multi-select, a price range slider, and Clear-all.</li>
+    <li><strong>Sort style</strong> — dropdown, buttons or tabs.</li>
+    <li><strong>Grid</strong> — choose a layout (classic / minimal / masonry / magazine / card) and products-per-row per device.</li>
+  </ul>
+  <p>Open the <strong>Main collection</strong> section to set the banner (alignment, height, background, sub-category nav) and the grid + filter options above.</p>
+</section>
+
+<section id="blog">
+  <h2>Blog / Journal</h2>
+  <p>Open the <strong>Blog pages</strong> (journal) section:</p>
+  <ul>
+    <li><strong>Layout</strong> — Magazine, Grid, Masonry, List, Featured-hero or Carousel; choose the featured-article position.</li>
+    <li><strong>Category tabs</strong> filter posts by tag with <strong>AJAX (no reload)</strong> and URL update.</li>
+    <li><strong>Article cards</strong> — toggle category, date, read-time, author and excerpt; optional badges (Featured / Trending / Latest / Editor's pick, driven by tags).</li>
+    <li><strong>Pagination</strong> — numbered, Load-more, or infinite scroll.</li>
+    <li><strong>Video posts</strong> (YouTube / Vimeo / self-hosted via a post metafield) and an article <strong>reading-progress</strong> bar.</li>
+  </ul>
+</section>
+
+<section id="i18n">
+  <h2>Languages &amp; currency</h2>
+  <p>The theme ships in 10 languages with right-to-left support. To offer them, publish the languages you want in <strong>Settings → Languages</strong>. For multi-currency, set up <strong>Settings → Markets</strong> — the header and footer country/currency selectors then appear automatically with real Shopify rates.</p>
+</section>
+
+<section id="apps">
+  <h2>Using apps</h2>
+  <p>Sartoria is Online Store 2.0-native, so most apps work with no theme edits:</p>
+  <ul>
+    <li><strong>App blocks</strong> — in the editor, click <strong>Add block → Apps</strong> inside a section (product, cart, collection, content, header, footer) and place the app's block.</li>
+    <li><strong>App embeds</strong> — global widgets (chat, pop-ups, trust badges) turn on under <strong>Theme settings → App embeds</strong>.</li>
+  </ul>
+  <p>Built to work cleanly with reviews (Judge.me, Loox, Yotpo), email/SMS (Klaviyo, Privy), upsell/loyalty/subscription apps, and more.</p>
+</section>
+
+<section id="faq">
+  <h2>FAQ</h2>
+  <h3>Do I need apps to use Sartoria?</h3>
+  <p>No — wishlist, size guide, back-in-stock, bundles, A+ content, reviews display, filtering, currency/language and more are built in. You can add apps if you want extra functionality.</p>
+  <h3>Will switching presets delete my content?</h3>
+  <p>No. Presets change styling and the demo homepage; your products and menus are unaffected.</p>
+  <h3>How do I make product galleries look their best?</h3>
+  <p>Upload multiple images of the same product (front, back, detail). The theme serves responsive, lazy-loaded images automatically.</p>
+</section>
+
+<section id="support">
+  <h2>Support</h2>
+  <p>Need help with the Sartoria theme? Email us at <strong><a href="mailto:info@tantrixsolutions.com">info@tantrixsolutions.com</a></strong>. We typically respond within <strong>24–36 hours</strong>.</p>
+</section>
+</div>
+
+<footer>Sartoria Theme · Documentation · © <span id="y"></span> Sartoria</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
